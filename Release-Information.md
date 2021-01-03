@@ -13,7 +13,7 @@ To Download the Autyper installer 0.0.1 for Windows 64bits  [Click here](https:/
 - There are a few Models listed in the following [Link](https://discourse.mozilla.org/t/links-to-pretrained-models/62688)
 
 ## Tutorial
-[Video Tutorial] (https://youtu.be/90G1kLvMrtY)
+[Video Tutorial](https://youtu.be/90G1kLvMrtY)
 
 ## Credits:
 - DeepSpeech: https://deepspeech.readthedocs.io
