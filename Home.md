@@ -4,7 +4,7 @@
 
 To Download the Autyper installer 0.0.1 for Windows 64bits  [Click here](https://github.com/mvaranda/autyper/raw/v0.0.1/app/installers/AuTyperInstaller.0.0.1.exe)
 
-To Download the Autyper installer 0.0.1 for Debian/Ubuntu 64bits [Click here](https://github.com/mvaranda/autyper/blob/linux/autyper_01.01.0001_amd64.deb)
+To Download the Autyper installer 0.0.1 for Debian/Ubuntu 64bits [Click here](https://github.com/mvaranda/autyper/raw/linux/autyper_01.01.0001_amd64.deb)
 
 ## English Model files 
 - To Download the Model [Click here](https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/deepspeech-0.9.3-models.pbmm)
